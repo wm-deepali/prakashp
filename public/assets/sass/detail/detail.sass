@@ -1,0 +1,1120 @@
+@import '../_var'
+
+@mixin sec-pad
+  padding: 70px 0
+  @include media(1280)
+    padding: 66px 0
+  @include media(1024)
+    padding: 60px 0
+  @include media(991)
+    padding: 56px 0
+  @include media(768)
+    padding: 50px 0
+  @include media(540)
+    padding: 40px 0
+
+@mixin line-clamp($lines)
+  display: -webkit-box
+  -webkit-line-clamp: $lines
+  -webkit-box-orient: vertical
+  overflow: hidden
+
+@keyframes marquee
+  from
+    transform: translateX(0)
+  to
+    transform: translateX(-50%)
+
+@keyframes marqueePulse
+  0%
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, .7)
+  70%
+    box-shadow: 0 0 0 7px rgba(255, 255, 255, 0)
+  100%
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0)
+
+.marquee
+  padding: 14px 0
+  @include media(1280)
+    padding: 13px 0
+  @include media(1024)
+    padding: 12px 0
+  @include media(991)
+    padding: 11px 0
+  @include media(768)
+    padding: 10px 0
+  @include media(540)
+    padding: 8px 0
+  background: var(--white)
+  border-top: 1px solid var(--border)
+  border-bottom: 1px solid var(--border)
+  overflow: hidden
+  .marquee-wrap
+    display: flex
+    align-items: center
+    background: var(--gray)
+    border-radius: 6px
+    @include media(540)
+      border-radius: 4px
+    overflow: hidden
+  .marquee-label
+    position: relative
+    z-index: 2
+    flex-shrink: 0
+    display: flex
+    align-items: center
+    gap: 10px
+    @include media(540)
+      gap: 8px
+    padding: 12px 34px 12px 18px
+    @include media(1280)
+      padding: 12px 32px 12px 18px
+    @include media(1024)
+      padding: 11px 30px 11px 16px
+    @include media(991)
+      padding: 11px 28px 11px 15px
+    @include media(768)
+      padding: 10px 26px 10px 14px
+    @include media(540)
+      padding: 9px 22px 9px 12px
+    background: var(--primary)
+    clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%)
+    @include media(540)
+      clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%)
+  .marquee-dot
+    flex-shrink: 0
+    width: 8px
+    height: 8px
+    @include media(540)
+      width: 7px
+      height: 7px
+    border-radius: 50%
+    background: var(--white)
+    animation: marqueePulse 1.8s ease-out infinite
+  .marquee-text
+    font-size: 16px
+    @include media(768)
+      font-size: 15px
+    @include media(540)
+      font-size: 14px
+    line-height: 1.3
+    white-space: nowrap
+    color: var(--white)
+  .marquee-box
+    position: relative
+    flex: 1
+    min-width: 0
+    margin-left: -16px
+    @include media(540)
+      margin-left: -12px
+    padding-left: 16px
+    @include media(540)
+      padding-left: 12px
+    overflow: hidden
+    mask-image: linear-gradient(to right, transparent 0, #000 40px, #000 calc(100% - 40px), transparent 100%)
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 40px, #000 calc(100% - 40px), transparent 100%)
+    @include media(540)
+      mask-image: linear-gradient(to right, transparent 0, #000 20px, #000 calc(100% - 20px), transparent 100%)
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 20px, #000 calc(100% - 20px), transparent 100%)
+    &:hover .marquee-track
+      animation-play-state: paused
+  .marquee-track
+    display: flex
+    width: max-content
+    animation: marquee 50s linear infinite
+    @include media(540)
+      animation-duration: 40s
+    @media (prefers-reduced-motion: reduce)
+      animation: none
+  .marquee-list
+    display: flex
+    align-items: center
+    flex-shrink: 0
+    gap: 36px
+    @include media(1280)
+      gap: 34px
+    @include media(1024)
+      gap: 32px
+    @include media(991)
+      gap: 30px
+    @include media(768)
+      gap: 28px
+    @include media(540)
+      gap: 22px
+    margin: 0
+    padding: 0 36px 0 0
+    @include media(1280)
+      padding-right: 34px
+    @include media(1024)
+      padding-right: 32px
+    @include media(991)
+      padding-right: 30px
+    @include media(768)
+      padding-right: 28px
+    @include media(540)
+      padding-right: 22px
+    list-style: none
+    li
+      position: relative
+      display: flex
+      align-items: center
+      white-space: nowrap
+      &::after
+        content: ''
+        position: absolute
+        top: 50%
+        right: -20px
+        @include media(1280)
+          right: -19px
+        @include media(1024)
+          right: -18px
+        @include media(991)
+          right: -17px
+        @include media(768)
+          right: -17px
+        @include media(540)
+          right: -14px
+        width: 6px
+        height: 6px
+        @include media(540)
+          width: 5px
+          height: 5px
+        border-radius: 50%
+        background: var(--primary)
+        transform: translateY(-50%)
+    a
+      font-size: 16px
+      @include media(768)
+        font-size: 15px
+      @include media(540)
+        font-size: 14px
+      text-decoration: none
+      color: var(--black)
+      transition: color .3s
+      &:hover
+        color: var(--primary)
+
+.gad
+  position: relative
+  border: 1px solid var(--border)
+  border-radius: 10px
+  @include media(540)
+    border-radius: 8px
+  background: var(--white)
+  overflow: hidden
+  .gad-bar
+    display: flex
+    align-items: center
+    justify-content: space-between
+    padding: 4px 6px 4px 12px
+    @include media(768)
+      padding: 4px 6px 4px 10px
+    @include media(540)
+      padding: 3px 5px 3px 10px
+  .gad-label
+    font-size: 14px
+    @include media(768)
+      font-size: 13px
+    @include media(540)
+      font-size: 12px
+    line-height: 1.3
+    color: var(--text)
+  .gad-close
+    display: grid
+    place-items: center
+    width: 24px
+    height: 24px
+    @include media(540)
+      width: 22px
+      height: 22px
+    padding: 0
+    border: 0
+    border-radius: 50%
+    background: var(--gray)
+    color: var(--black)
+    cursor: pointer
+    transition: background .3s, color .3s
+    &:hover
+      background: var(--primary)
+      color: var(--white)
+    svg
+      width: 12px
+      height: 12px
+      @include media(540)
+        width: 11px
+        height: 11px
+  .gad-link
+    display: block
+    background: var(--gray)
+    img
+      display: block
+      width: 100%
+      height: 100%
+      object-fit: cover
+  &.gad-side .gad-link
+    aspect-ratio: 300 / 100
+
+.detail-secA,
+.detail-secB,
+.detail-secC
+  a
+    text-decoration: none
+    color: inherit
+  img
+    display: block
+    width: 100%
+    height: 100%
+    object-fit: cover
+
+.detail-secA
+  padding: 50px 0 0
+ 
+  background: var(--white)
+  .breadcrumb
+    margin-bottom: 16px
+    @include media(768)
+      margin-bottom: 12px
+    @include media(540)
+      margin-bottom: 10px
+    ol
+      display: flex
+      align-items: center
+      flex-wrap: wrap
+      gap: 6px 12px
+      @include media(768)
+        gap: 6px 10px
+      @include media(540)
+        gap: 4px 10px
+      margin: 0
+      padding: 0
+      list-style: none
+    li
+      position: relative
+      font-size: 14px
+      @include media(768)
+        font-size: 13px
+      @include media(540)
+        font-size: 12px
+      line-height: 1.3
+      color: var(--text)
+      &:not(:last-child)
+        padding-right: 16px
+        @include media(540)
+          padding-right: 14px
+        &::after
+          content: ''
+          position: absolute
+          top: 50%
+          right: 2px
+          width: 6px
+          height: 6px
+          @include media(540)
+            width: 5px
+            height: 5px
+          border-top: 1.5px solid var(--text)
+          border-right: 1.5px solid var(--text)
+          transform: translateY(-50%) rotate(45deg)
+      &:last-child
+        max-width: 100%
+        color: var(--black)
+        overflow: hidden
+        text-overflow: ellipsis
+        white-space: nowrap
+    a
+      transition: color .3s
+      &:hover
+        color: var(--primary)
+  .detail-banner
+    position: relative
+    display: flex
+    align-items: flex-end
+    height: 460px
+    @include media(1280)
+      height: 440px
+    @include media(1024)
+      height: 420px
+    @include media(991)
+      height: 400px
+    @include media(768)
+      height: 380px
+    @include media(540)
+      height: 340px
+    margin: 0
+    border-radius: 16px
+    @include media(768)
+      border-radius: 12px
+    @include media(540)
+      border-radius: 10px
+    overflow: hidden
+    background: var(--black)
+    > img
+      position: absolute
+      top: 0
+      left: 0
+      width: 100%
+      height: 100%
+      object-fit: cover
+      object-position: center 20%
+    &::after
+      content: ''
+      position: absolute
+      top: 0
+      left: 0
+      width: 100%
+      height: 100%
+      background: linear-gradient(to top, rgba(0, 0, 0, .88) 0%, rgba(0, 0, 0, .5) 42%, rgba(0, 0, 0, 0) 78%)
+    figcaption
+      position: absolute
+      top: 16px
+      right: 16px
+      @include media(768)
+        top: 14px
+        right: 14px
+      @include media(540)
+        top: 12px
+        right: 12px
+      z-index: 2
+      padding: 4px 10px
+      @include media(540)
+        padding: 3px 8px
+      border-radius: 4px
+      background: rgba(0, 0, 0, .55)
+      backdrop-filter: blur(3px)
+      font-size: 13px
+      @include media(540)
+        font-size: 12px
+      line-height: 1.3
+      color: var(--white)
+    .banner-content
+      position: relative
+      z-index: 2
+      width: 100%
+      max-width: 900px
+      padding: 40px 44px
+   
+    .banner-cat
+      display: inline-block
+      margin-bottom: 14px
+      @include media(768)
+        margin-bottom: 12px
+      @include media(540)
+        margin-bottom: 10px
+      padding: 5px 14px
+      @include media(768)
+        padding: 5px 13px
+      @include media(540)
+        padding: 4px 12px
+      border-radius: 4px
+      background: var(--primary)
+      font-size: 14px
+      @include media(768)
+        font-size: 13px
+      @include media(540)
+        font-size: 12px
+      line-height: 1.3
+      color: var(--white)
+    h1
+      margin: 0
+      color: var(--white)
+      width: 100%
+      max-width: 100%
+      @include line-clamp(4)
+      @include media(1280)
+        font-size: 34px
+      @include media(1024)
+        font-size: 30px
+      @include media(991)
+        font-size: 28px
+      @include media(768)
+        font-size: 26px
+      @include media(540)
+        font-size: 21px
+        line-height: 1.4
+  .detail-meta
+    display: flex
+    align-items: center
+    justify-content: space-between
+    flex-wrap: wrap
+    gap: 14px 20px
+    @include media(768)
+      gap: 12px 16px
+    @include media(540)
+      gap: 12px 14px
+    padding: 18px 0
+    @include media(768)
+      padding: 16px 0
+    @include media(540)
+      padding: 14px 0
+    border-bottom: 1px solid var(--border)
+  .meta-left
+    display: flex
+    align-items: center
+    flex-wrap: wrap
+    gap: 10px 24px
+    @include media(1024)
+      gap: 10px 20px
+    @include media(768)
+      gap: 10px 18px
+    @include media(540)
+      gap: 8px 14px
+    min-width: 0
+  .meta-author
+    display: flex
+    align-items: center
+    gap: 8px
+    @include media(540)
+      gap: 6px
+    font-size: 14px
+    @include media(768)
+      font-size: 13px
+    @include media(540)
+      font-size: 12px
+    line-height: 1.3
+    color: var(--text)
+    img
+      flex-shrink: 0
+      width: 34px
+      height: 34px
+      @include media(768)
+        width: 32px
+        height: 32px
+      @include media(540)
+        width: 30px
+        height: 30px
+      border-radius: 50%
+    strong
+      color: var(--black)
+  .meta-item
+    display: inline-flex
+    align-items: center
+    gap: 6px
+    @include media(540)
+      gap: 5px
+    font-size: 14px
+    @include media(768)
+      font-size: 13px
+    @include media(540)
+      font-size: 12px
+    line-height: 1.3
+    color: var(--text)
+    svg
+      flex-shrink: 0
+      width: 16px
+      height: 16px
+      @include media(768)
+        width: 15px
+        height: 15px
+      @include media(540)
+        width: 14px
+        height: 14px
+      color: var(--primary)
+  .share-list
+    display: flex
+    align-items: center
+    gap: 10px
+    @include media(540)
+      gap: 8px
+    margin: 0
+    padding: 0
+    list-style: none
+    a
+      display: grid
+      place-items: center
+      width: 38px
+      height: 38px
+      @include media(768)
+        width: 36px
+        height: 36px
+      @include media(540)
+        width: 34px
+        height: 34px
+      border: 1px solid var(--border)
+      border-radius: 50%
+      background: var(--white)
+      color: var(--black)
+      transition: background .3s, color .3s, border-color .3s, transform .3s
+      &:hover
+        border-color: var(--primary)
+        background: var(--primary)
+        color: var(--white)
+        transform: translateY(-3px)
+      svg
+        width: 16px
+        height: 16px
+        @include media(540)
+          width: 14px
+          height: 14px
+
+.detail-secB
+  padding: 36px 0 70px
+  @include media(1280)
+    padding: 34px 0 66px
+  @include media(1024)
+    padding: 32px 0 60px
+  @include media(991)
+    padding: 28px 0 56px
+  @include media(768)
+    padding: 26px 0 50px
+  @include media(540)
+    padding: 22px 0 40px
+  background: var(--white)
+  .badge
+    display: inline-block
+    padding: 2px 8px
+    @include media(540)
+      padding: 1px 7px
+    background: var(--primary)
+    color: var(--white)
+    font-size: 12px
+    @include media(540)
+      font-size: 11px
+    font-weight: 700
+    line-height: 1.6
+  .detail-wrap
+    display: grid
+    grid-template-columns: minmax(0, 1fr) 370px
+    @include media(1280)
+      grid-template-columns: minmax(0, 1fr) 340px
+    @include media(1024)
+      grid-template-columns: minmax(0, 1fr)
+    gap: 40px
+    @include media(1280)
+      gap: 30px
+    @include media(1024)
+      gap: 40px
+    @include media(991)
+      gap: 36px
+    @include media(768)
+      gap: 34px
+    @include media(540)
+      gap: 30px
+    align-items: start
+  .detail-main
+    min-width: 0
+  .detail-lead
+    margin: 0 0 24px
+    @include media(768)
+      margin-bottom: 20px
+    padding-left: 16px
+    @include media(540)
+      padding-left: 12px
+    border-left: 4px solid var(--primary)
+    @include media(540)
+      border-left-width: 3px
+    font-size: 24px
+    @include media(1280)
+      font-size: 23px
+    @include media(1024)
+      font-size: 22px
+    @include media(991)
+      font-size: 21px
+    @include media(768)
+      font-size: 20px
+    @include media(540)
+      font-size: 18px
+    line-height: 1.5
+    color: var(--black)
+  .detail-body
+    p
+      margin: 0 0 22px
+      @include media(768)
+        margin-bottom: 20px
+      @include media(540)
+        margin-bottom: 18px
+      font-size: 18px
+      @include media(768)
+        font-size: 17px
+      @include media(540)
+        font-size: 16px
+      line-height: 1.9
+      @include media(991)
+        line-height: 1.85
+      @include media(540)
+        line-height: 1.8
+      color: var(--black)
+    .gad
+      margin: 30px 0
+      @include media(768)
+        margin: 26px 0
+      @include media(540)
+        margin: 22px 0
+  .detail-tags
+    display: flex
+    flex-wrap: wrap
+    gap: 10px
+    @include media(540)
+      gap: 8px
+    margin: 8px 0 0
+    padding: 0
+    list-style: none
+    a
+      display: block
+      padding: 6px 16px
+      @include media(768)
+        padding: 6px 14px
+      @include media(540)
+        padding: 5px 12px
+      border: 1px solid var(--border)
+      border-radius: 30px
+      font-size: 14px
+      @include media(768)
+        font-size: 13px
+      @include media(540)
+        font-size: 12px
+      line-height: 1.3
+      color: var(--black)
+      transition: background .3s, color .3s, border-color .3s
+      &:hover
+        border-color: var(--primary)
+        background: var(--primary)
+        color: var(--white)
+  .comment-box
+    margin-top: 44px
+    @include media(1024)
+      margin-top: 40px
+    @include media(768)
+      margin-top: 36px
+    padding: 30px
+    @include media(991)
+      padding: 28px
+    @include media(768)
+      padding: 24px 20px
+    @include media(540)
+      padding: 20px 16px
+    border-radius: 14px
+    @include media(540)
+      border-radius: 12px
+    background: var(--gray)
+    .cmt-title
+      position: relative
+      margin: 0 0 24px
+      @include media(540)
+        margin: 0 0 20px
+      padding-left: 12px
+      @include media(540)
+        padding-left: 10px
+      font-size: 22px
+      @include media(768)
+        font-size: 20px
+      @include media(540)
+        font-size: 18px
+      line-height: 1.2
+      color: var(--black)
+      &::before
+        content: ''
+        position: absolute
+        top: 2px
+        bottom: 2px
+        left: 0
+        width: 3px
+        border-radius: 3px
+        background: var(--primary)
+    .cmt-sub
+      margin: 0 0 6px
+      font-size: 28px
+      @include media(1024)
+        font-size: 26px
+      @include media(768)
+        font-size: 24px
+      @include media(540)
+        font-size: 22px
+      line-height: 1.25
+      color: var(--black)
+    .cmt-note
+      margin: 0 0 30px
+      @include media(768)
+        margin-bottom: 26px
+      @include media(540)
+        margin-bottom: 24px
+      font-size: 15px
+      @include media(540)
+        font-size: 14px
+      line-height: 1.5
+      color: var(--text)
+    .cmt-row
+      display: grid
+      grid-template-columns: repeat(3, minmax(0, 1fr))
+      @include media(768)
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      @include media(540)
+        grid-template-columns: minmax(0, 1fr)
+      gap: 26px 28px
+      @include media(1280)
+        gap: 24px 26px
+      @include media(1024)
+        gap: 24px 24px
+      @include media(991)
+        gap: 22px 22px
+      @include media(768)
+        gap: 22px 20px
+      @include media(540)
+        gap: 22px
+      margin-bottom: 26px
+      @include media(768)
+        margin-bottom: 24px
+      @include media(540)
+        margin-bottom: 22px
+  .detail-side
+    display: flex
+    flex-direction: column
+    gap: 24px
+    @include media(1024)
+      gap: 22px
+    @include media(768)
+      gap: 20px
+    min-width: 0
+    @media (min-width: 1025px)
+      position: sticky
+      top: calc(var(--sticky-top, 0px) + 20px)
+  .side-box
+    padding: 20px
+    @include media(1280)
+      padding: 18px
+    @include media(540)
+      padding: 16px
+    border-radius: 12px
+    @include media(540)
+      border-radius: 10px
+    background: var(--white)
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .08)
+  .side-title
+    position: relative
+    margin: 0 0 16px
+    @include media(768)
+      margin: 0 0 14px
+    @include media(540)
+      margin: 0 0 12px
+    padding-left: 12px
+    @include media(540)
+      padding-left: 10px
+    font-size: 22px
+    @include media(1280)
+      font-size: 20px
+    @include media(768)
+      font-size: 19px
+    @include media(540)
+      font-size: 18px
+    line-height: 1.2
+    color: var(--black)
+    &::before
+      content: ''
+      position: absolute
+      top: 2px
+      bottom: 2px
+      left: 0
+      width: 3px
+      border-radius: 3px
+      background: var(--primary)
+  .big-list
+    margin: 0
+    padding: 0
+    list-style: none
+    li
+      display: flex
+      align-items: flex-start
+      gap: 12px
+      @include media(1280)
+        gap: 10px
+      @include media(1024)
+        gap: 12px
+      @include media(540)
+        gap: 10px
+      padding: 14px 0
+      @include media(540)
+        padding: 12px 0
+      border-bottom: 1px solid var(--border)
+      &:first-child
+        padding-top: 0
+      &:last-child
+        padding-bottom: 0
+        border-bottom: 0
+      &:hover
+        .title
+          color: var(--primary)
+        .thumb img
+          transform: scale(1.08)
+    .thumb
+      flex-shrink: 0
+      display: block
+      width: 84px
+      @include media(1280)
+        width: 72px
+      @include media(1024)
+        width: 84px
+      @include media(768)
+        width: 80px
+      @include media(540)
+        width: 76px
+      aspect-ratio: 4 / 3
+      border-radius: 8px
+      overflow: hidden
+      background: var(--gray)
+      img
+        transition: transform .6s
+    .side-text
+      flex: 1
+      display: flex
+      flex-direction: column
+      align-items: flex-start
+      gap: 6px
+      @include media(540)
+        gap: 5px
+      min-width: 0
+    .title
+      display: block
+      min-width: 0
+      font-size: 16px
+      @include media(1280)
+        font-size: 15px
+      @include media(1024)
+        font-size: 16px
+      @include media(991)
+        font-size: 15px
+      @include media(540)
+        font-size: 14px
+      line-height: 1.45
+      color: var(--black)
+      @include line-clamp(3)
+      transition: color .3s
+    .meta
+      display: flex
+      align-items: center
+      flex-wrap: wrap
+      gap: 2px 10px
+      @include media(540)
+        gap: 2px 8px
+      font-size: 12px
+      @include media(540)
+        font-size: 11px
+      line-height: 1.5
+      color: var(--text)
+      .name
+        color: var(--primary)
+        font-weight: 600
+      .date
+        position: relative
+        padding-left: 10px
+        &::before
+          content: ''
+          position: absolute
+          top: 50%
+          left: 0
+          width: 4px
+          height: 4px
+          border-radius: 50%
+          background: var(--text)
+          transform: translateY(-50%)
+      .views
+        display: inline-flex
+        align-items: center
+        gap: 4px
+        svg
+          flex-shrink: 0
+          width: 13px
+          height: 13px
+          @include media(540)
+            width: 12px
+            height: 12px
+          color: var(--primary)
+
+.detail-secC
+  @include sec-pad
+  background: var(--gray)
+  .sec-head
+    display: flex
+    align-items: center
+    justify-content: space-between
+    gap: 16px
+    @include media(540)
+      gap: 10px
+    margin-bottom: 30px
+    @include media(1280)
+      margin-bottom: 28px
+    @include media(1024)
+      margin-bottom: 26px
+    @include media(768)
+      margin-bottom: 24px
+    @include media(540)
+      margin-bottom: 20px
+    .heading
+      margin: 0 auto
+      h3
+        margin: 0
+  .swiper-wrap
+    position: relative
+  .swiper-button
+    position: absolute
+    top: 25%
+    left: 10px
+    right: 10px
+    @include media(768)
+      left: 8px
+      right: 8px
+    @include media(540)
+      left: 6px
+      right: 6px
+    z-index: 5
+    display: flex
+    align-items: center
+    justify-content: space-between
+    translate: 0 -50%
+    pointer-events: none
+    button
+      display: grid
+      place-items: center
+      width: 44px
+      height: 44px
+      @include media(1280)
+        width: 42px
+        height: 42px
+      @include media(1024)
+        width: 40px
+        height: 40px
+      @include media(991)
+        width: 38px
+        height: 38px
+      @include media(768)
+        width: 36px
+        height: 36px
+      @include media(540)
+        width: 32px
+        height: 32px
+      padding: 0
+      border: 0
+      border-radius: 50%
+      background: var(--white)
+      color: var(--black)
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .18)
+      cursor: pointer
+      pointer-events: auto
+      transition: background .3s, color .3s, opacity .3s
+      &:hover
+        background: var(--primary)
+        color: var(--white)
+      &.swiper-button-disabled
+        opacity: .4
+        pointer-events: none
+      svg
+        width: 20px
+        height: 20px
+        @include media(1024)
+          width: 19px
+          height: 19px
+        @include media(768)
+          width: 18px
+          height: 18px
+        @include media(540)
+          width: 16px
+          height: 16px
+  .like-grid
+    width: 100%
+    min-width: 0
+    overflow: hidden
+  .like-card
+    min-width: 0
+    height: auto
+    border: 1px solid var(--border)
+    border-radius: 12px
+    @include media(540)
+      border-radius: 10px
+    overflow: hidden
+    background: var(--white)
+    transition: transform .3s
+    &:hover
+      transform: translateY(-4px)
+    .img
+      display: block
+      aspect-ratio: 3 / 2
+      overflow: hidden
+      img
+        transition: transform .6s
+      &:hover img
+        transform: scale(1.06)
+    .like-body
+      display: flex
+      flex-direction: column
+      align-items: flex-start
+      gap: 8px
+      @include media(768)
+        gap: 6px
+      padding: 16px 16px 18px
+      @include media(1024)
+        padding: 15px 15px 17px
+      @include media(768)
+        padding: 14px 14px 16px
+      @include media(540)
+        padding: 12px 12px 14px
+    .like-cat
+      display: block
+      font-size: 14px
+      @include media(540)
+        font-size: 13px
+      font-weight: 600
+      line-height: 1.3
+      color: var(--primary)
+    h4
+      margin: 0
+      font-size: 18px
+      @include media(1024)
+        font-size: 17px
+      @include media(768)
+        font-size: 16px
+      @include media(540)
+        font-size: 15px
+      line-height: 1.45
+      color: var(--black)
+      @include line-clamp(3)
+      a
+        font-size: inherit
+        font-weight: inherit
+        line-height: inherit
+        transition: color .3s
+        &:hover
+          color: var(--primary)
+    .like-meta
+      display: flex
+      align-items: center
+      flex-wrap: wrap
+      gap: 4px 8px
+      @include media(540)
+        gap: 4px 6px
+      margin-top: 6px
+      @include media(768)
+        margin-top: 4px
+      padding-top: 12px
+      @include media(768)
+        padding-top: 10px
+      width: 100%
+      border-top: 1px solid var(--border)
+      font-size: 14px
+      @include media(540)
+        font-size: 13px
+      line-height: 1.4
+      color: var(--text)
+      .avatar
+        flex-shrink: 0
+        width: 30px
+        height: 30px
+        @include media(768)
+          width: 28px
+          height: 28px
+        @include media(540)
+          width: 26px
+          height: 26px
+        border-radius: 50%
+      .name
+        color: var(--text)
+        font-weight: 500
+      .date
+        position: relative
+        padding-left: 12px
+        &::before
+          content: ''
+          position: absolute
+          top: 50%
+          left: 0
+          width: 4px
+          height: 4px
+          border-radius: 50%
+          background: var(--text)
+          transform: translateY(-50%)

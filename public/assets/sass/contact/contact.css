@@ -1,0 +1,2139 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.page-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 340px;
+}
+@media only screen and (max-width: 1280px) {
+  .page-banner {
+    min-height: 330px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .page-banner {
+    min-height: 320px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .page-banner {
+    min-height: 310px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .page-banner {
+    min-height: 280px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .page-banner {
+    min-height: 240px;
+  }
+}
+.page-banner {
+  background: var(--black);
+  overflow: hidden;
+}
+.page-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(15, 20, 35, 0.55) 0%, rgba(15, 20, 35, 0.78) 100%);
+}
+.page-banner .banner-img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.page-banner .container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+.page-banner .banner-copy {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 50px 0;
+}
+@media only screen and (max-width: 1280px) {
+  .page-banner .banner-copy {
+    padding: 48px 0;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .page-banner .banner-copy {
+    padding: 46px 0;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .page-banner .banner-copy {
+    padding: 44px 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .page-banner .banner-copy {
+    padding: 40px 0;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .page-banner .banner-copy {
+    padding: 32px 0;
+  }
+}
+.page-banner .banner-copy {
+  text-align: center;
+}
+.page-banner h1 {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 12px;
+}
+@media only screen and (max-width: 768px) {
+  .page-banner h1 {
+    margin: 0 0 10px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .page-banner h1 {
+    margin: 0 0 8px;
+  }
+}
+.page-banner h1 {
+  font-size: 48px;
+}
+@media only screen and (max-width: 1280px) {
+  .page-banner h1 {
+    font-size: 44px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .page-banner h1 {
+    font-size: 40px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .page-banner h1 {
+    font-size: 38px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .page-banner h1 {
+    font-size: 34px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .page-banner h1 {
+    font-size: 28px;
+  }
+}
+.page-banner h1 {
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--white);
+}
+.page-banner p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.page-crumb {
+  margin-bottom: 14px;
+}
+@media only screen and (max-width: 1024px) {
+  .page-crumb {
+    margin-bottom: 13px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .page-crumb {
+    margin-bottom: 12px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .page-crumb {
+    margin-bottom: 10px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .page-crumb {
+    margin-bottom: 8px;
+  }
+}
+.page-crumb {
+  font-size: 14px;
+}
+@media only screen and (max-width: 1280px) {
+  .page-crumb {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .page-crumb {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .page-crumb {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .page-crumb {
+    font-size: 12px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .page-crumb {
+    font-size: 11px;
+  }
+}
+.page-crumb {
+  line-height: 1.4;
+}
+.page-crumb ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media only screen and (max-width: 768px) {
+  .page-crumb ul {
+    gap: 6px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .page-crumb ul {
+    gap: 5px;
+  }
+}
+.page-crumb ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.page-crumb li {
+  display: flex;
+  align-items: center;
+}
+.page-crumb a {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: inherit;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+.page-crumb a:hover {
+  color: var(--white);
+}
+.page-crumb a.active {
+  color: var(--white);
+  font-weight: 600;
+}
+.page-crumb .crumb-separator {
+  color: rgba(255, 255, 255, 0.6);
+}
+.page-crumb.light a {
+  color: var(--text);
+}
+.page-crumb.light a:hover, .page-crumb.light a.active {
+  color: var(--primary);
+}
+.page-crumb.light .crumb-separator {
+  color: var(--text);
+}
+
+.contact-secA a,
+.contact-secB a,
+.contact-secC a,
+.contact-secD a,
+.contact-secE a {
+  text-decoration: none;
+  color: inherit;
+}
+.contact-secA .kicker,
+.contact-secB .kicker,
+.contact-secC .kicker,
+.contact-secD .kicker,
+.contact-secE .kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .kicker,
+  .contact-secB .kicker,
+  .contact-secC .kicker,
+  .contact-secD .kicker,
+  .contact-secE .kicker {
+    gap: 8px;
+  }
+}
+.contact-secA .kicker,
+.contact-secB .kicker,
+.contact-secC .kicker,
+.contact-secD .kicker,
+.contact-secE .kicker {
+  margin-bottom: 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .kicker,
+  .contact-secB .kicker,
+  .contact-secC .kicker,
+  .contact-secD .kicker,
+  .contact-secE .kicker {
+    margin-bottom: 8px;
+  }
+}
+.contact-secA .kicker,
+.contact-secB .kicker,
+.contact-secC .kicker,
+.contact-secD .kicker,
+.contact-secE .kicker {
+  font-size: 14px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .kicker,
+  .contact-secB .kicker,
+  .contact-secC .kicker,
+  .contact-secD .kicker,
+  .contact-secE .kicker {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .kicker,
+  .contact-secB .kicker,
+  .contact-secC .kicker,
+  .contact-secD .kicker,
+  .contact-secE .kicker {
+    font-size: 12px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .kicker,
+  .contact-secB .kicker,
+  .contact-secC .kicker,
+  .contact-secD .kicker,
+  .contact-secE .kicker {
+    font-size: 11px;
+  }
+}
+.contact-secA .kicker,
+.contact-secB .kicker,
+.contact-secC .kicker,
+.contact-secD .kicker,
+.contact-secE .kicker {
+  line-height: 1.3;
+  letter-spacing: 1px;
+  color: var(--primary);
+}
+.contact-secA .kicker::before,
+.contact-secB .kicker::before,
+.contact-secC .kicker::before,
+.contact-secD .kicker::before,
+.contact-secE .kicker::before {
+  content: "";
+  width: 28px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .kicker::before,
+  .contact-secB .kicker::before,
+  .contact-secC .kicker::before,
+  .contact-secD .kicker::before,
+  .contact-secE .kicker::before {
+    width: 24px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .kicker::before,
+  .contact-secB .kicker::before,
+  .contact-secC .kicker::before,
+  .contact-secD .kicker::before,
+  .contact-secE .kicker::before {
+    width: 20px;
+  }
+}
+.contact-secA .kicker::before,
+.contact-secB .kicker::before,
+.contact-secC .kicker::before,
+.contact-secD .kicker::before,
+.contact-secE .kicker::before {
+  height: 3px;
+  border-radius: 3px;
+  background: var(--primary);
+}
+.contact-secA .heading,
+.contact-secB .heading,
+.contact-secC .heading,
+.contact-secD .heading,
+.contact-secE .heading {
+  max-width: 720px;
+  margin: 0 auto 40px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secA .heading,
+  .contact-secB .heading,
+  .contact-secC .heading,
+  .contact-secD .heading,
+  .contact-secE .heading {
+    margin: 0 auto 38px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .heading,
+  .contact-secB .heading,
+  .contact-secC .heading,
+  .contact-secD .heading,
+  .contact-secE .heading {
+    margin: 0 auto 36px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .heading,
+  .contact-secB .heading,
+  .contact-secC .heading,
+  .contact-secD .heading,
+  .contact-secE .heading {
+    margin: 0 auto 34px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .heading,
+  .contact-secB .heading,
+  .contact-secC .heading,
+  .contact-secD .heading,
+  .contact-secE .heading {
+    margin: 0 auto 30px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .heading,
+  .contact-secB .heading,
+  .contact-secC .heading,
+  .contact-secD .heading,
+  .contact-secE .heading {
+    margin: 0 auto 24px;
+  }
+}
+.contact-secA .heading,
+.contact-secB .heading,
+.contact-secC .heading,
+.contact-secD .heading,
+.contact-secE .heading {
+  text-align: center;
+}
+.contact-secA .heading h3,
+.contact-secB .heading h3,
+.contact-secC .heading h3,
+.contact-secD .heading h3,
+.contact-secE .heading h3 {
+  margin: 0 0 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .heading h3,
+  .contact-secB .heading h3,
+  .contact-secC .heading h3,
+  .contact-secD .heading h3,
+  .contact-secE .heading h3 {
+    margin: 0 0 8px;
+  }
+}
+.contact-secA .heading p,
+.contact-secB .heading p,
+.contact-secC .heading p,
+.contact-secD .heading p,
+.contact-secE .heading p {
+  margin: 0;
+  color: var(--text);
+}
+.contact-secA .check-list,
+.contact-secB .check-list,
+.contact-secC .check-list,
+.contact-secD .check-list,
+.contact-secE .check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .check-list,
+  .contact-secB .check-list,
+  .contact-secC .check-list,
+  .contact-secD .check-list,
+  .contact-secE .check-list {
+    gap: 10px;
+  }
+}
+.contact-secA .check-list,
+.contact-secB .check-list,
+.contact-secC .check-list,
+.contact-secD .check-list,
+.contact-secE .check-list {
+  margin: 20px 0 0;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .check-list,
+  .contact-secB .check-list,
+  .contact-secC .check-list,
+  .contact-secD .check-list,
+  .contact-secE .check-list {
+    margin: 18px 0 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .check-list,
+  .contact-secB .check-list,
+  .contact-secC .check-list,
+  .contact-secD .check-list,
+  .contact-secE .check-list {
+    margin: 16px 0 0;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .check-list,
+  .contact-secB .check-list,
+  .contact-secC .check-list,
+  .contact-secD .check-list,
+  .contact-secE .check-list {
+    margin: 14px 0 0;
+  }
+}
+.contact-secA .check-list,
+.contact-secB .check-list,
+.contact-secC .check-list,
+.contact-secD .check-list,
+.contact-secE .check-list {
+  padding: 0;
+  list-style: none;
+}
+.contact-secA .check-list li,
+.contact-secB .check-list li,
+.contact-secC .check-list li,
+.contact-secD .check-list li,
+.contact-secE .check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .check-list li,
+  .contact-secB .check-list li,
+  .contact-secC .check-list li,
+  .contact-secD .check-list li,
+  .contact-secE .check-list li {
+    gap: 10px;
+  }
+}
+.contact-secA .check-list li,
+.contact-secB .check-list li,
+.contact-secC .check-list li,
+.contact-secD .check-list li,
+.contact-secE .check-list li {
+  font-size: 16px;
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .check-list li,
+  .contact-secB .check-list li,
+  .contact-secC .check-list li,
+  .contact-secD .check-list li,
+  .contact-secE .check-list li {
+    font-size: 15px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .check-list li,
+  .contact-secB .check-list li,
+  .contact-secC .check-list li,
+  .contact-secD .check-list li,
+  .contact-secE .check-list li {
+    font-size: 15px;
+  }
+}
+.contact-secA .check-list li,
+.contact-secB .check-list li,
+.contact-secC .check-list li,
+.contact-secD .check-list li,
+.contact-secE .check-list li {
+  line-height: 1.6;
+  color: var(--black);
+}
+.contact-secA .check-list svg,
+.contact-secB .check-list svg,
+.contact-secC .check-list svg,
+.contact-secD .check-list svg,
+.contact-secE .check-list svg {
+  flex-shrink: 0;
+  width: 24px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .check-list svg,
+  .contact-secB .check-list svg,
+  .contact-secC .check-list svg,
+  .contact-secD .check-list svg,
+  .contact-secE .check-list svg {
+    width: 22px;
+  }
+}
+.contact-secA .check-list svg,
+.contact-secB .check-list svg,
+.contact-secC .check-list svg,
+.contact-secD .check-list svg,
+.contact-secE .check-list svg {
+  height: 24px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .check-list svg,
+  .contact-secB .check-list svg,
+  .contact-secC .check-list svg,
+  .contact-secD .check-list svg,
+  .contact-secE .check-list svg {
+    height: 22px;
+  }
+}
+.contact-secA .check-list svg,
+.contact-secB .check-list svg,
+.contact-secC .check-list svg,
+.contact-secD .check-list svg,
+.contact-secE .check-list svg {
+  padding: 5px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .check-list svg,
+  .contact-secB .check-list svg,
+  .contact-secC .check-list svg,
+  .contact-secD .check-list svg,
+  .contact-secE .check-list svg {
+    padding: 4px;
+  }
+}
+.contact-secA .check-list svg,
+.contact-secB .check-list svg,
+.contact-secC .check-list svg,
+.contact-secD .check-list svg,
+.contact-secE .check-list svg {
+  border-radius: 50%;
+  background: #fff0f1;
+  color: var(--primary);
+}
+.contact-secA .contact-btn,
+.contact-secB .contact-btn,
+.contact-secC .contact-btn,
+.contact-secD .contact-btn,
+.contact-secE .contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    padding: 12px 30px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    padding: 12px 28px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    padding: 11px 28px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    padding: 10px 26px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    padding: 10px 24px;
+  }
+}
+.contact-secA .contact-btn,
+.contact-secB .contact-btn,
+.contact-secC .contact-btn,
+.contact-secD .contact-btn,
+.contact-secE .contact-btn {
+  border: 2px solid var(--primary);
+  border-radius: 30px;
+  background: var(--primary);
+  font-family: inherit;
+  font-size: 16px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    font-size: 15px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .contact-btn,
+  .contact-secB .contact-btn,
+  .contact-secC .contact-btn,
+  .contact-secD .contact-btn,
+  .contact-secE .contact-btn {
+    font-size: 14px;
+  }
+}
+.contact-secA .contact-btn,
+.contact-secB .contact-btn,
+.contact-secC .contact-btn,
+.contact-secD .contact-btn,
+.contact-secE .contact-btn {
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--white);
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+.contact-secA .contact-btn:hover,
+.contact-secB .contact-btn:hover,
+.contact-secC .contact-btn:hover,
+.contact-secD .contact-btn:hover,
+.contact-secE .contact-btn:hover {
+  background: transparent;
+  color: var(--primary);
+}
+
+.contact-secA {
+  padding: 70px 0;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secA {
+    padding: 66px 0;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA {
+    padding: 60px 0;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA {
+    padding: 56px 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA {
+    padding: 50px 0;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA {
+    padding: 40px 0;
+  }
+}
+.contact-secA {
+  background: var(--white);
+}
+.contact-secA .info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.contact-secA .info-grid {
+  gap: 22px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secA .info-grid {
+    gap: 18px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .info-grid {
+    gap: 16px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .info-grid {
+    gap: 16px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-grid {
+    gap: 14px;
+  }
+}
+.contact-secA .info-card {
+  position: relative;
+  min-width: 0;
+  padding: 28px 22px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secA .info-card {
+    padding: 26px 20px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .info-card {
+    padding: 24px 20px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .info-card {
+    padding: 24px 18px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card {
+    padding: 22px 18px;
+  }
+}
+.contact-secA .info-card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card {
+    border-radius: 12px;
+  }
+}
+.contact-secA .info-card {
+  background: var(--white);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+.contact-secA .info-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--primary);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+.contact-secA .info-card:hover .info-icon {
+  background: var(--primary);
+  color: var(--white);
+}
+.contact-secA .info-card .info-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .info-card .info-icon {
+    width: 50px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .info-card .info-icon {
+    width: 48px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .info-card .info-icon {
+    width: 46px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card .info-icon {
+    width: 44px;
+  }
+}
+.contact-secA .info-card .info-icon {
+  height: 52px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secA .info-card .info-icon {
+    height: 50px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .info-card .info-icon {
+    height: 48px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .info-card .info-icon {
+    height: 46px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card .info-icon {
+    height: 44px;
+  }
+}
+.contact-secA .info-card .info-icon {
+  margin-bottom: 16px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .info-card .info-icon {
+    margin-bottom: 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card .info-icon {
+    margin-bottom: 12px;
+  }
+}
+.contact-secA .info-card .info-icon {
+  border-radius: 12px;
+  background: #fff0f1;
+  color: var(--primary);
+  transition: background 0.3s, color 0.3s;
+}
+.contact-secA .info-card .info-icon svg {
+  width: 24px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card .info-icon svg {
+    width: 22px;
+  }
+}
+.contact-secA .info-card .info-icon svg {
+  height: 24px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card .info-icon svg {
+    height: 22px;
+  }
+}
+.contact-secA .info-card h4 {
+  margin: 0 0 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card h4 {
+    margin: 0 0 8px;
+  }
+}
+.contact-secA .info-card h4 {
+  font-size: 21px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secA .info-card h4 {
+    font-size: 20px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secA .info-card h4 {
+    font-size: 19px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .info-card h4 {
+    font-size: 18px;
+  }
+}
+.contact-secA .info-card h4 {
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--black);
+}
+.contact-secA .info-card p {
+  margin: 0 0 4px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.contact-secA .info-card p a {
+  transition: color 0.3s;
+}
+.contact-secA .info-card p a:hover {
+  color: var(--primary);
+}
+
+.contact-secB {
+  padding: 70px 0;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secB {
+    padding: 66px 0;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secB {
+    padding: 60px 0;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secB {
+    padding: 56px 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB {
+    padding: 50px 0;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB {
+    padding: 40px 0;
+  }
+}
+.contact-secB {
+  background: var(--gray);
+}
+.contact-secB .touch-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secB .touch-wrap {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .touch-wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.contact-secB .touch-wrap {
+  gap: 50px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secB .touch-wrap {
+    gap: 44px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secB .touch-wrap {
+    gap: 34px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secB .touch-wrap {
+    gap: 30px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .touch-wrap {
+    gap: 26px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .touch-wrap {
+    gap: 22px;
+  }
+}
+.contact-secB .touch-wrap {
+  align-items: center;
+}
+.contact-secB .touch-text {
+  min-width: 0;
+}
+.contact-secB .touch-text h2 {
+  margin: 0 0 18px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .touch-text h2 {
+    margin: 0 0 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .touch-text h2 {
+    margin: 0 0 12px;
+  }
+}
+.contact-secB .touch-text h2 {
+  font-size: 32px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secB .touch-text h2 {
+    font-size: 30px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secB .touch-text h2 {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secB .touch-text h2 {
+    font-size: 27px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .touch-text h2 {
+    font-size: 26px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .touch-text h2 {
+    font-size: 22px;
+  }
+}
+.contact-secB .touch-text h2 {
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--black);
+}
+.contact-secB .touch-text p {
+  margin: 0 0 14px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .touch-text p {
+    margin: 0 0 12px;
+  }
+}
+.contact-secB .touch-text p {
+  color: var(--text);
+}
+.contact-secB .form-card {
+  min-width: 0;
+  padding: 34px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secB .form-card {
+    padding: 32px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secB .form-card {
+    padding: 30px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secB .form-card {
+    padding: 28px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .form-card {
+    padding: 26px 20px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-card {
+    padding: 22px 16px;
+  }
+}
+.contact-secB .form-card {
+  border-radius: 16px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-card {
+    border-radius: 12px;
+  }
+}
+.contact-secB .form-card {
+  background: var(--white);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+.contact-secB .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.contact-secB .form-grid {
+  gap: 18px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secB .form-grid {
+    gap: 16px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .form-grid {
+    gap: 14px;
+  }
+}
+.contact-secB .form-group {
+  position: relative;
+  min-width: 0;
+}
+.contact-secB .form-group.full {
+  grid-column: 1/-1;
+}
+.contact-secB .form-group input,
+.contact-secB .form-group textarea {
+  display: block;
+  width: 100%;
+  background: var(--white);
+  font-family: inherit;
+  font-size: 16px;
+}
+@media only screen and (max-width: 991px) {
+  .contact-secB .form-group input,
+  .contact-secB .form-group textarea {
+    font-size: 15px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-group input,
+  .contact-secB .form-group textarea {
+    font-size: 15px;
+  }
+}
+.contact-secB .form-group input,
+.contact-secB .form-group textarea {
+  line-height: 1.5;
+  color: var(--black);
+  outline: 0;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.contact-secB .form-group input {
+  height: 54px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .form-group input {
+    height: 52px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-group input {
+    height: 50px;
+  }
+}
+.contact-secB .form-group label {
+  position: absolute;
+  top: 17px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .form-group label {
+    top: 16px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-group label {
+    top: 15px;
+  }
+}
+.contact-secB .form-group label {
+  left: 16px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-group label {
+    left: 14px;
+  }
+}
+.contact-secB .form-group label {
+  font-size: 15px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .form-group label {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-group label {
+    font-size: 13px;
+  }
+}
+.contact-secB .form-group label {
+  line-height: 1.3;
+  color: var(--text);
+  pointer-events: none;
+  transition: top 0.25s, font-size 0.25s, color 0.25s;
+}
+.contact-secB .form-group input:not(:-moz-placeholder) + label, .contact-secB .form-group textarea:not(:-moz-placeholder) + label {
+  top: 6px;
+  font-size: 12px;
+}
+.contact-secB .form-group input:focus + label,
+.contact-secB .form-group input:not(:placeholder-shown) + label,
+.contact-secB .form-group textarea:focus + label,
+.contact-secB .form-group textarea:not(:placeholder-shown) + label {
+  top: 6px;
+  font-size: 12px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .form-group input:not(:-moz-placeholder) + label, .contact-secB .form-group textarea:not(:-moz-placeholder) + label {
+    font-size: 11px;
+  }
+  .contact-secB .form-group input:focus + label,
+  .contact-secB .form-group input:not(:placeholder-shown) + label,
+  .contact-secB .form-group textarea:focus + label,
+  .contact-secB .form-group textarea:not(:placeholder-shown) + label {
+    font-size: 11px;
+  }
+}
+.contact-secB .form-group input:not(:-moz-placeholder) + label, .contact-secB .form-group textarea:not(:-moz-placeholder) + label {
+  color: var(--primary);
+}
+.contact-secB .form-group input:focus + label,
+.contact-secB .form-group input:not(:placeholder-shown) + label,
+.contact-secB .form-group textarea:focus + label,
+.contact-secB .form-group textarea:not(:placeholder-shown) + label {
+  color: var(--primary);
+}
+.contact-secB .submit-grp {
+  margin-top: 20px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .submit-grp {
+    margin-top: 18px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .submit-grp {
+    margin-top: 16px;
+  }
+}
+
+.contact-secC {
+  padding: 70px 0;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secC {
+    padding: 66px 0;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secC {
+    padding: 60px 0;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secC {
+    padding: 56px 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC {
+    padding: 50px 0;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC {
+    padding: 40px 0;
+  }
+}
+.contact-secC {
+  background: var(--white);
+}
+.contact-secC .map-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secC .map-wrap {
+    grid-template-columns: minmax(0, 1fr) 320px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secC .map-wrap {
+    grid-template-columns: minmax(0, 1fr) 300px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC .map-wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.contact-secC .map-wrap {
+  gap: 24px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secC .map-wrap {
+    gap: 20px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC .map-wrap {
+    gap: 18px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-wrap {
+    gap: 14px;
+  }
+}
+.contact-secC .map-box {
+  min-width: 0;
+  height: 420px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secC .map-box {
+    height: 400px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secC .map-box {
+    height: 380px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secC .map-box {
+    height: 360px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC .map-box {
+    height: 320px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-box {
+    height: 260px;
+  }
+}
+.contact-secC .map-box {
+  border-radius: 16px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-box {
+    border-radius: 12px;
+  }
+}
+.contact-secC .map-box {
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+.contact-secC .map-box iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.contact-secC .map-card {
+  min-width: 0;
+  padding: 30px 26px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secC .map-card {
+    padding: 26px 22px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secC .map-card {
+    padding: 24px 20px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC .map-card {
+    padding: 24px 20px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-card {
+    padding: 22px 18px;
+  }
+}
+.contact-secC .map-card {
+  border-left: 4px solid var(--primary);
+  border-radius: 0 14px 14px 0;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-card {
+    border-radius: 0 12px 12px 0;
+  }
+}
+.contact-secC .map-card {
+  background: var(--gray);
+}
+.contact-secC .map-card h4 {
+  margin: 0 0 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-card h4 {
+    margin: 0 0 8px;
+  }
+}
+.contact-secC .map-card h4 {
+  font-size: 22px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secC .map-card h4 {
+    font-size: 21px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secC .map-card h4 {
+    font-size: 20px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC .map-card h4 {
+    font-size: 19px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-card h4 {
+    font-size: 18px;
+  }
+}
+.contact-secC .map-card h4 {
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--black);
+}
+.contact-secC .map-card p {
+  margin: 0 0 16px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC .map-card p {
+    margin: 0 0 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-card p {
+    margin: 0 0 12px;
+  }
+}
+.contact-secC .map-card p {
+  color: var(--text);
+}
+.contact-secC .map-card .contact-btn {
+  margin-top: 8px;
+}
+.contact-secC .map-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-meta {
+    gap: 8px;
+  }
+}
+.contact-secC .map-meta {
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+.contact-secC .map-meta li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-meta li {
+    gap: 8px;
+  }
+}
+.contact-secC .map-meta li {
+  font-size: 15px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secC .map-meta li {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-meta li {
+    font-size: 13px;
+  }
+}
+.contact-secC .map-meta li {
+  line-height: 1.5;
+  color: var(--black);
+}
+.contact-secC .map-meta svg {
+  flex-shrink: 0;
+  width: 18px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-meta svg {
+    width: 16px;
+  }
+}
+.contact-secC .map-meta svg {
+  height: 18px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC .map-meta svg {
+    height: 16px;
+  }
+}
+.contact-secC .map-meta svg {
+  color: var(--primary);
+}
+
+.contact-secD {
+  padding: 70px 0;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secD {
+    padding: 66px 0;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secD {
+    padding: 60px 0;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secD {
+    padding: 56px 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secD {
+    padding: 50px 0;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD {
+    padding: 40px 0;
+  }
+}
+.contact-secD {
+  background: var(--gray);
+}
+.contact-secD .edit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secD .edit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.contact-secD .edit-grid {
+  gap: 22px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secD .edit-grid {
+    gap: 18px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secD .edit-grid {
+    gap: 16px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secD .edit-grid {
+    gap: 16px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-grid {
+    gap: 14px;
+  }
+}
+.contact-secD .edit-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 28px 22px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secD .edit-card {
+    padding: 26px 20px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secD .edit-card {
+    padding: 24px 20px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secD .edit-card {
+    padding: 24px 18px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card {
+    padding: 22px 18px;
+  }
+}
+.contact-secD .edit-card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card {
+    border-radius: 12px;
+  }
+}
+.contact-secD .edit-card {
+  background: var(--white);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+.contact-secD .edit-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--primary);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+.contact-secD .edit-card:hover .edit-icon {
+  background: var(--primary);
+  color: var(--white);
+}
+.contact-secD .edit-card .edit-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secD .edit-card .edit-icon {
+    width: 50px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secD .edit-card .edit-icon {
+    width: 48px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secD .edit-card .edit-icon {
+    width: 46px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card .edit-icon {
+    width: 44px;
+  }
+}
+.contact-secD .edit-card .edit-icon {
+  height: 52px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secD .edit-card .edit-icon {
+    height: 50px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secD .edit-card .edit-icon {
+    height: 48px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secD .edit-card .edit-icon {
+    height: 46px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card .edit-icon {
+    height: 44px;
+  }
+}
+.contact-secD .edit-card .edit-icon {
+  margin-bottom: 16px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secD .edit-card .edit-icon {
+    margin-bottom: 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card .edit-icon {
+    margin-bottom: 12px;
+  }
+}
+.contact-secD .edit-card .edit-icon {
+  border-radius: 12px;
+  background: #fff0f1;
+  color: var(--primary);
+  transition: background 0.3s, color 0.3s;
+}
+.contact-secD .edit-card .edit-icon svg {
+  width: 24px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card .edit-icon svg {
+    width: 22px;
+  }
+}
+.contact-secD .edit-card .edit-icon svg {
+  height: 24px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card .edit-icon svg {
+    height: 22px;
+  }
+}
+.contact-secD .edit-card h4 {
+  margin: 0 0 10px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card h4 {
+    margin: 0 0 8px;
+  }
+}
+.contact-secD .edit-card h4 {
+  font-size: 21px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secD .edit-card h4 {
+    font-size: 20px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secD .edit-card h4 {
+    font-size: 19px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card h4 {
+    font-size: 18px;
+  }
+}
+.contact-secD .edit-card h4 {
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--black);
+}
+.contact-secD .edit-card p {
+  margin: 0 0 14px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card p {
+    margin: 0 0 12px;
+  }
+}
+.contact-secD .edit-card p {
+  color: var(--text);
+}
+.contact-secD .edit-card a {
+  margin-top: auto;
+  font-size: 15px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secD .edit-card a {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secD .edit-card a {
+    font-size: 13px;
+  }
+}
+.contact-secD .edit-card a {
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary);
+  overflow-wrap: anywhere;
+}
+.contact-secD .edit-card a:hover {
+  text-decoration: underline;
+}
+
+.contact-secE {
+  padding: 70px 0;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secE {
+    padding: 66px 0;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secE {
+    padding: 60px 0;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secE {
+    padding: 56px 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE {
+    padding: 50px 0;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE {
+    padding: 40px 0;
+  }
+}
+.contact-secE {
+  background: var(--white);
+}
+.contact-secE .follow-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.contact-secE .follow-box {
+  justify-content: space-between;
+  gap: 30px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secE .follow-box {
+    gap: 26px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-box {
+    gap: 20px;
+  }
+}
+.contact-secE .follow-box {
+  padding: 40px 44px;
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secE .follow-box {
+    padding: 38px 40px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secE .follow-box {
+    padding: 32px 28px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secE .follow-box {
+    padding: 30px 26px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-box {
+    padding: 28px 22px;
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .follow-box {
+    padding: 24px 18px;
+  }
+}
+.contact-secE .follow-box {
+  border-radius: 16px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .follow-box {
+    border-radius: 12px;
+  }
+}
+.contact-secE .follow-box {
+  background: linear-gradient(120deg, var(--primary) 0%, #8f0a10 100%);
+  overflow: hidden;
+}
+.contact-secE .follow-box::after {
+  content: "";
+  position: absolute;
+  top: -90px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-box::after {
+    top: -70px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .follow-box::after {
+    top: -50px;
+  }
+}
+.contact-secE .follow-box::after {
+  right: -60px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-box::after {
+    right: -50px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .follow-box::after {
+    right: -40px;
+  }
+}
+.contact-secE .follow-box::after {
+  width: 260px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secE .follow-box::after {
+    width: 220px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-box::after {
+    width: 200px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .follow-box::after {
+    width: 150px;
+  }
+}
+.contact-secE .follow-box::after {
+  height: 260px;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secE .follow-box::after {
+    height: 220px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-box::after {
+    height: 200px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .follow-box::after {
+    height: 150px;
+  }
+}
+.contact-secE .follow-box::after {
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+.contact-secE .follow-text {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+.contact-secE .follow-text h3 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--white);
+}
+@media only screen and (max-width: 1280px) {
+  .contact-secE .follow-text h3 {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secE .follow-text h3 {
+    font-size: 26px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .contact-secE .follow-text h3 {
+    font-size: 25px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .follow-text h3 {
+    font-size: 24px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .follow-text h3 {
+    font-size: 21px;
+  }
+}
+.contact-secE .follow-text p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+.contact-secE .social-list {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .social-list {
+    gap: 10px;
+    justify-content: center;
+    margin: 0 auto;
+  }
+}
+.contact-secE .social-list a {
+  display: grid;
+  place-items: center;
+  width: 46px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .social-list a {
+    width: 44px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .social-list a {
+    width: 40px;
+  }
+}
+.contact-secE .social-list a {
+  height: 46px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secE .social-list a {
+    height: 44px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .social-list a {
+    height: 40px;
+  }
+}
+.contact-secE .social-list a {
+  border: 2px solid var(--white);
+  border-radius: 50%;
+  color: var(--white);
+  transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+.contact-secE .social-list a:hover {
+  background: var(--white);
+  color: var(--primary);
+  transform: translateY(-3px);
+}
+.contact-secE .social-list svg {
+  width: 20px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .social-list svg {
+    width: 18px;
+  }
+}
+.contact-secE .social-list svg {
+  height: 20px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secE .social-list svg {
+    height: 18px;
+  }
+}/*# sourceMappingURL=contact.css.map */

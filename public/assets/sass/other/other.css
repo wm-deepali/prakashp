@@ -1,0 +1,520 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.privacy-secA {
+  padding: 0 0 65px;
+  margin: calc(var(--headerheight) + 118px) 0 0 !important;
+}
+@media only screen and (max-width: 991px) {
+  .privacy-secA {
+    margin: calc(var(--headerheight) + 55px) 0 0 !important;
+  }
+}
+.privacy-secA .website-content .heading {
+  text-align: left;
+  font-size: 36px;
+  margin-bottom: 25px;
+  color: var(--black);
+  font-family: "Mukta";
+  font-weight: 700;
+  width: 100%;
+  max-width: 100%;
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content .heading {
+    font-size: 26px;
+  }
+}
+.privacy-secA .website-content h2 {
+  font-size: 28px;
+  font-weight: 500;
+}
+.privacy-secA .website-content h3 {
+  font-size: 24px;
+  font-weight: 500;
+}
+.privacy-secA .website-content h4 {
+  font-size: 20px;
+  font-weight: 500;
+}
+.privacy-secA .website-content h5 {
+  font-size: 17px;
+}
+.privacy-secA .website-content h6 {
+  font-size: 15px;
+}
+.privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4 {
+  margin: 40px 0 15px;
+}
+.privacy-secA .website-content h5, .privacy-secA .website-content h6 {
+  margin: 30px 0 15px;
+}
+.privacy-secA .website-content h1, .privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA .website-content h5, .privacy-secA .website-content h6 {
+  font-family: "Mukta";
+}
+.privacy-secA .website-content p, .privacy-secA .website-content li {
+  color: var(--text);
+  text-align: left;
+}
+.privacy-secA .website-content a {
+  color: #000000;
+}
+.privacy-secA .website-content a:hover {
+  text-decoration: underline;
+}
+.privacy-secA .website-content p {
+  margin-bottom: 20px;
+}
+.privacy-secA .website-content ul {
+  margin-bottom: 20px;
+  padding-left: 35px;
+}
+.privacy-secA .website-content ul li {
+  position: relative;
+  padding-left: 35px;
+  font-family: "Mukta";
+}
+.privacy-secA .website-content ul li:not(:last-child) {
+  margin-bottom: 6px;
+}
+.privacy-secA .website-content ul li::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 10px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+@media (max-width: 675px) {
+  .privacy-secA {
+    padding: 0 0 45px;
+  }
+}
+@media (max-width: 991px) {
+  .privacy-secA .website-content h1 {
+    font-size: 42px;
+  }
+}
+@media (max-width: 675px) {
+  .privacy-secA .website-content h1 {
+    font-size: 34px;
+  }
+}
+@media (max-width: 520px) {
+  .privacy-secA .website-content h1 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 675px) {
+  .privacy-secA .website-content h2 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 675px) {
+  .privacy-secA .website-content h3 {
+    font-size: 21px;
+  }
+}
+@media (max-width: 675px) {
+  .privacy-secA .website-content ul {
+    padding-left: 10px;
+  }
+}
+@media (max-width: 675px) {
+  .privacy-secA .website-content ul li {
+    padding-left: 25px;
+  }
+}
+
+.comman-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner {
+    min-height: 90vh;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner {
+    min-height: 80vh;
+  }
+}
+.comman-banner {
+  overflow: hidden;
+  color: var(--white);
+}
+.comman-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.25) 50%, rgba(0, 0, 0, 0.65) 100%);
+}
+.comman-banner video,
+.comman-banner .banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.comman-banner .container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 60px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .container {
+    padding-top: 50px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .container {
+    padding-top: 40px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .container {
+    padding-top: 30px;
+  }
+}
+.comman-banner .container {
+  padding-bottom: 60px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .container {
+    padding-bottom: 50px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .container {
+    padding-bottom: 40px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .container {
+    padding-bottom: 30px;
+  }
+}
+.comman-banner .bg-wrapper {
+  width: 100%;
+  max-width: 700px;
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper {
+    max-width: 100%;
+  }
+}
+.comman-banner .bg-wrapper {
+  margin: 0 auto;
+  text-align: center;
+}
+.comman-banner .bg-wrapper .status-icon {
+  display: grid;
+  place-items: center;
+  width: 90px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .status-icon {
+    width: 80px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .status-icon {
+    width: 72px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .status-icon {
+    width: 64px;
+  }
+}
+.comman-banner .bg-wrapper .status-icon {
+  height: 90px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .status-icon {
+    height: 80px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .status-icon {
+    height: 72px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .status-icon {
+    height: 64px;
+  }
+}
+.comman-banner .bg-wrapper .status-icon {
+  margin: 0 auto 24px;
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .status-icon {
+    margin: 0 auto 20px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .status-icon {
+    margin: 0 auto 16px;
+  }
+}
+.comman-banner .bg-wrapper .status-icon {
+  border: 3px solid var(--white);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+}
+.comman-banner .bg-wrapper .status-icon svg {
+  width: 40px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .status-icon svg {
+    width: 36px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .status-icon svg {
+    width: 32px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .status-icon svg {
+    width: 28px;
+  }
+}
+.comman-banner .bg-wrapper .status-icon svg {
+  height: 40px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .status-icon svg {
+    height: 36px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .status-icon svg {
+    height: 32px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .status-icon svg {
+    height: 28px;
+  }
+}
+.comman-banner .bg-wrapper .error-code {
+  display: block;
+  margin-bottom: 10px;
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .error-code {
+    margin-bottom: 6px;
+  }
+}
+.comman-banner .bg-wrapper .error-code {
+  font-family: "Kugile";
+  font-size: 140px;
+}
+@media only screen and (max-width: 1280px) {
+  .comman-banner .bg-wrapper .error-code {
+    font-size: 130px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .error-code {
+    font-size: 110px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .comman-banner .bg-wrapper .error-code {
+    font-size: 100px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .error-code {
+    font-size: 90px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .error-code {
+    font-size: 72px;
+  }
+}
+.comman-banner .bg-wrapper .error-code {
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 4px;
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .error-code {
+    letter-spacing: 2px;
+  }
+}
+.comman-banner .bg-wrapper .error-code {
+  color: var(--white);
+}
+.comman-banner .bg-wrapper .heading h1 {
+  width: 100%;
+  max-width: 100%;
+  margin: auto;
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .heading h1 {
+    white-space: normal;
+  }
+}
+.comman-banner .bg-wrapper .heading h1 {
+  white-space: nowrap;
+  color: var(--white);
+  text-transform: uppercase;
+}
+.comman-banner .bg-wrapper .heading h3 {
+  margin-bottom: 10px;
+  font-size: 48px;
+}
+@media only screen and (max-width: 1280px) {
+  .comman-banner .bg-wrapper .heading h3 {
+    font-size: 44px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .heading h3 {
+    font-size: 40px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .comman-banner .bg-wrapper .heading h3 {
+    font-size: 38px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .heading h3 {
+    font-size: 34px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .heading h3 {
+    font-size: 28px;
+  }
+}
+.comman-banner .bg-wrapper .heading h3 {
+  line-height: 1;
+  color: var(--white);
+}
+.comman-banner .bg-wrapper .heading p {
+  max-width: 520px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .heading p {
+    padding-bottom: 26px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .heading p {
+    padding-bottom: 22px;
+  }
+}
+.comman-banner .bg-wrapper .heading p {
+  font-family: "Mukta";
+  font-weight: 300;
+  color: var(--white);
+}
+.comman-banner .bg-wrapper .heading .btn-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .heading .btn-group {
+    gap: 14px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .heading .btn-group {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+.comman-banner .bg-wrapper .heading .btn-group .btn {
+  margin: 0;
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .heading .btn-group .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+.comman-banner .bg-wrapper .heading .btn-primary {
+  margin: 0 auto;
+}
+.comman-banner .bg-wrapper .heading .btn-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .heading .btn-line {
+    padding: 12px 28px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .comman-banner .bg-wrapper .heading .btn-line {
+    padding: 11px 26px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .heading .btn-line {
+    padding: 10px 24px;
+  }
+}
+.comman-banner .bg-wrapper .heading .btn-line {
+  border: 2px solid var(--white);
+  border-radius: 30px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 16px;
+}
+@media only screen and (max-width: 1024px) {
+  .comman-banner .bg-wrapper .heading .btn-line {
+    font-size: 15px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .comman-banner .bg-wrapper .heading .btn-line {
+    font-size: 14px;
+  }
+}
+.comman-banner .bg-wrapper .heading .btn-line {
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--white);
+  transition: background 0.3s, color 0.3s;
+}
+.comman-banner .bg-wrapper .heading .btn-line:hover {
+  background: var(--white);
+  color: var(--black);
+}/*# sourceMappingURL=other.css.map */
