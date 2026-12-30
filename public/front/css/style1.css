@@ -1,0 +1,536 @@
+/* ================================== Reusable Code ============================ */
+h1,h2,h3,h4,h5,h6 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+p {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+.primary-heading {
+  color: #E31616;
+}
+.secondry-heading {
+  color: #003873;
+}
+.primary-btn {
+  background: #E31616;
+  color: #fff;
+  border-radius: 0;
+  padding: 5px 20px 5px 20px;
+  font-weight: 600;
+  text-decoration-line: none;
+  margin-bottom: 5px;
+}
+.primary-btn:hover {
+  background: #E31616;
+  color: #fff;
+  border-radius: 0;
+  padding: 5px 20px 5px 20px;
+  font-weight: 600;
+  text-decoration-line: none;
+}
+.middle-header-list .dropdown.icons .dropdown-toggle::after {
+  display: none;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.sticky-top {
+  background: #fff;
+}
+
+/* ====================================== Main Css ============================= */
+/* .slick-dots li button:before {
+  font-size: 10px !important;
+} */
+
+.main-header {
+  background: #E31616;
+  color: #fff !important;
+}
+.middle-header {
+  background: #010065;
+  color: #fff;
+}
+.middle-header .middle-header-wrapper .middle-header-list .middle-header-item {
+  color: #fff;
+  text-decoration-line: none;
+  padding-top: 10px;
+}
+.middle-header .middle-header-wrapper .middle-header-list .icons {
+  color: #fff;
+  text-decoration-line: none;
+  padding-top: 10px;
+}
+.middle-header .middle-header-wrapper .middle-header-list .icons.navigate {
+  margin-left: 10%;
+}
+.middle-header .middle-header-wrapper .middle-header-list .logo-img {
+  width: 325px;
+  height: 52px;
+  margin-right: 20px;
+}
+
+/* ======================================= Main Header ============================ */
+.navbar-expand-lg .navbar-nav .nav-link {
+  color: #fff;
+}
+.nevigation-left.navbar-nav .nav-link {
+  padding: 5px 20px;
+  text-decoration: none;
+}
+.nevigation-right.navbar-nav .nav-link {
+  padding: 5px 12px;
+}
+
+/* ======================================== Breakin News ================================== */
+.breaking-news {
+  background: #F6F6F6;
+}
+.breaking-news .breaking-news-wrapper li {
+  padding-left: 15px;
+  display: inline-block;
+}
+.breaking-news .breaking-news-wrapper li::marker {
+  color: red;
+}
+
+
+/* ======================================== Banner ================================== */
+.banner .banner-wrapper .carousel-item .banner-img {
+  min-height: 340px;
+  height: 414px;
+}
+.banner .carousel-caption {
+  position: absolute;
+  right: 5%;
+  bottom: 0.25rem;
+  left: 5%;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  color: #fff;
+  text-align: left;
+}
+.banner .carousel-caption h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+.banner .carousel-caption p {
+  font-size: 12px;
+  margin-bottom: 0;
+}
+.banner-right h5 {
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 5px !important;
+  margin-top: 0px !important;
+  font-weight: bold;
+}
+.banner-right p {
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 0px !important;
+  margin-top: 0px !important;
+}
+.banner-right a {
+  font-size: 11px;
+  line-height: 1.4;
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+.banner-right span {
+  margin-bottom: 2px !important;
+  font-size: 14px;
+}
+.banner .banner-right .card-body {
+  position: relative;
+}
+.banner .banner-right .card-body .physiotherapy-icon {
+  position: absolute;
+  right: 30px;
+  top: 60px;
+}
+.bazar {
+  position: relative;
+}
+.bazar .bazar-inner {
+  position: absolute;
+  top: 78%;
+  left: 10px;
+}
+
+
+.social-media {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  width: 100%;
+}
+.social-media .social-icon {
+  display: block;
+  background: red;
+  padding: 8px;
+  color: #fff;
+}
+.social-media .social-icon i {
+  padding: 6px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  font-size: 15px;
+  margin-right: 5px;
+}
+.Media-news .offer-banner img {
+  height: 170px;
+  width: 100%;
+  margin-top: 26px;
+}
+
+/* ==================================================== Introduction ================================== */
+.trendin-news {}
+.trendin-news .card-body p {
+  font-size: 14px;
+}
+.agrkhel-wrapper .card {
+  position: relative;
+  border-radius: 0;
+}
+.agrkhel-border {
+  position: absolute;
+  border-right: 1px solid lightgray !important;
+  right: -15px;
+  height: 72px;
+  top: 16px;
+}
+/* ===================================== PPN Strip ============================================= */
+.ppn-strip {
+  border-bottom: dashed;
+  border-top: dashed;
+}
+.ppn-strip-inner {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background: #E5FCFF;
+}
+.ppn-strip .ppn-strip-wrapper {
+
+}
+.ppn-strip .ppn-strip-wrapper .ppn-strip-wrapper-inner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.ppn-strip .ppn-strip-wrapper .ppn-strip-left .fa-twitter,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .fa-twitter,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .fa-twitter,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-right .fa-twitter {
+  color: #0083C0;
+  background: #000;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 50%;
+  margin-top: 70%;
+  margin-bottom: 70%;
+}
+
+.ppn-strip .ppn-strip-wrapper .wraping,
+.ppn-strip .ppn-strip-wrapper .wraping,
+.ppn-strip .ppn-strip-wrapper .wraping,
+.ppn-strip .ppn-strip-wrapper .wraping {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.ppn-strip .ppn-strip-wrapper .ppn-strip-left .title,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .title,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .title,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-right .title{
+  margin-top: 4%;
+  /* margin-bottom: 15px !important; */
+}
+
+.ppn-strip .ppn-strip-wrapper .ppn-strip-left .fa-heart,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .fa-heart,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .fa-heart,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-right .fa-heart {
+  color: #676767;
+  padding: 10px;
+  font-size: 22px;
+  margin-top: 50%;
+}
+
+
+.ppn-strip .ppn-strip-wrapper .ppn-strip-left,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two,
+.ppn-strip .ppn-strip-wrapper .ppn-strip-right {
+  background: #E5FCFF;
+  padding: 10px 0px 10px 10px;
+  font-size: 12px;
+}
+
+/* ================================== Footer ==================================== */
+.footer {
+  background: #000;
+  color: #fff;
+}
+.footer .footer-wrapper {
+  border-bottom: 1px solid lightgray;
+}
+.footer .footer-wrapper .f-one {
+  width: 100%;
+}
+.footer .footer-wrapper .f-one h5{
+  color: #fff;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.footer .footer-wrapper .f-one .f-list  {
+  padding-left: 5px;
+}
+.footer .footer-wrapper .f-one .f-items {}
+.footer .footer-wrapper .f-items .f-links {
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.top-footer {
+  border-bottom: 1px solid lightgray;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+.top-footer .top-footer-left {
+  text-align: left;
+}
+.top-footer .top-footer-right {
+  text-align: left;
+}
+.top-footer-right .email.form-control {
+  background: #000 !important;
+}
+.top-footer .top-footer-social-media {
+  margin-top: 20px;
+}
+.top-footer .top-footer-social-media .social-icon {
+  color: #fff;
+}
+.top-footer .top-footer-social-media .social-icon i {
+  padding: 10px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.box-img {
+  /* width: 200px; */
+  /* height: 100%; */
+}
+.box-inner {
+  width: 44%;
+  max-width: 100%;
+  height: 100%;
+}
+.box-inner-two {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+}
+.vitiy-wrapper .vitiy-img {
+  height: 180px;
+}
+.new-collection-wrapper {
+  height: 100%;
+}
+.new-collection-wrapper img {
+  min-height: 160px;
+}
+.slick-prev,
+.slick-next {
+  display: none !important;
+}
+
+
+/* ================================= Media Queary For Tablet ==========================  */
+
+@media (max-width: 992px) {
+  .top-header .top-headerform {
+    width: 50%;
+    max-width: 100%;
+  }
+  .top-header .top-list .list-item {
+    margin-left: 5%;
+  }
+  .middle-header .middle-header-wrapper .middle-header-list .icons.navigate {
+    margin-left: 1%;
+  }
+  .nevigation-left .nav-link.live-ppn {
+    display: none;
+  }
+  .nevigation-left.navbar-nav .nav-link {
+    padding: 0.5rem 1rem;
+  }
+  .nevigation-right.navbar-nav .nav-link {
+    padding-right: var(--bs-navbar-nav-link-padding-x);
+    padding-left: var(--bs-navbar-nav-link-padding-x);
+  }
+  .banner .banner-wrapper .carousel-item .banner-img {
+    height: 440px;
+  }
+  .box-inner {
+    width: 34%;
+    max-width: 100%;
+    height: 100%;
+  }
+
+  .ppn-strip .ppn-strip-wrapper .ppn-strip-left .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-right .fa-twitter {
+    margin-top: 110%;
+  }
+  .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping {
+    margin-top: 52%;
+  }
+
+}
+@media (min-width: 769px) {
+  .steps .steps-wrapper-left .nav-link.active {
+    width: 215px;
+    margin-right: -60px;
+  }
+  .agrkhel-border {
+    display: none;
+  }
+
+}
+.midd {
+    font-size: 1rem !important;
+}
+@media (max-width: 768px) {
+  .top-header .top-header-wrapper .top-header-items {
+    font-size: 10px;
+  }
+  /* .top-header .top-header-wrapper .top-header-items.e-paper {
+    display: none;
+  } */
+  .top-header .top-header-wrapper .sign-in {
+    display: none;
+  }
+
+  .middle-header .middle-header-wrapper .middle-header-list .icons.navigate {
+    margin-left: 30%;
+  }
+  .banner .banner-wrapper .carousel-item .banner-img {
+    height: 386px;
+  }
+  .box-inner {
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+  }
+  .vitiy-wrapper .vitiy-img {
+    height: auto;
+  }
+  .bazar .bazar-inner {
+    top: 70%;
+  }
+  .ppn-strip .ppn-strip-wrapper .ppn-strip-left .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-right .fa-twitter {
+    margin-top: 150%;
+  }
+  .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping {
+    margin-top: 76%;
+  }
+}
+@media (max-width: 576px) {
+  .bazar .bazar-inner {
+    top: 82%;
+  }
+}
+
+
+/* ================================= Media Queary For iphone ==========================  */
+@media (max-width: 575px) {
+  .middle-header .middle-header-wrapper .middle-header-list .icons.navigate {
+    margin-left: 14%;
+  }
+  .banner .banner-wrapper .carousel-item .banner-img {
+    height: auto;
+  }
+  .box-img {
+    width: auto;
+    height: 100%;
+  }
+
+  .ppn-strip .ppn-strip-wrapper .ppn-strip-left .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-right .fa-twitter {
+    margin-top: 76%;
+  }
+  .ppn-strip .ppn-strip-wrapper .ppn-strip-left .title, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .title, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .title, .ppn-strip .ppn-strip-wrapper .ppn-strip-right .title {
+    margin-top: 8%;
+  }
+  .top-footer {
+    flex-direction: column;
+  }
+  .top-footer .top-footer-right {
+    margin-top: 20px;
+  }
+  .middle-header .middle-header-wrapper .middle-header-list .logo-img {
+    width: 200px;
+    height: auto;
+    margin-right: 20px;
+  }
+
+}
+
+/* ================================= Media Queary For Mobiles ==========================  */
+@media (max-width: 320px) {
+  .banner-right .card-text.box-head-two {
+    display: none !important;
+  }
+
+  .ppn-strip .ppn-strip-wrapper .ppn-strip-left .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .fa-twitter, .ppn-strip .ppn-strip-wrapper .ppn-strip-right .fa-twitter {
+    margin-top: 126%;
+  }
+  .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping, .ppn-strip .ppn-strip-wrapper .wraping {
+    margin-top: 62%;
+    margin-bottom: 62%;
+  }
+  .ppn-strip .ppn-strip-wrapper .ppn-strip-left .fa-heart, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-one .fa-heart, .ppn-strip .ppn-strip-wrapper .ppn-strip-middle-two .fa-heart, .ppn-strip .ppn-strip-wrapper .ppn-strip-right .fa-heart {
+    margin-top: 100%;
+  }
+  .middle-header .middle-header-wrapper .middle-header-list .icons.navigate {
+    margin-left: 0%;
+  }
+  .bazar .bazar-inner {
+    top: 66%;
+  }
+}
+
+.news-details .news-reply-comment .comment-section-form .commbox{
+    margin-top:15px !important;
+}
+
+@media (max-width: 768px) {
+    iframe
+    {
+        width: 100%;
+        height:237px;
+    }
+}
+@media (min-width: 768px) {
+ iframe
+    {
+        width: 100%;
+           height: 392px;
+    }
+   }
+   
+   
+   @media (min-width: 992px) {
+ iframe
+    {
+        width: 100%;
+           height: 580px;
+    }
+   }
