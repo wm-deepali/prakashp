@@ -30,8 +30,8 @@
             <div class="container">
                 <div class="promo">
                     <ul>
-                        <li><a href="Epaper.html">ई-पेपर</a></li>
-                        <li><a href="become-repoter.html">रिपोर्टर बनें</a></li>
+                        <li><a href="{{ route('Epaper') }}">ई-पेपर</a></li>
+                        <li><a href="{{ route('become-repoter') }}">रिपोर्टर बनें</a></li>
                     </ul>
                 </div>
                 <div class="top-right">
@@ -71,39 +71,39 @@
                 </button>
 
                 <div class="logo">
-                    <a href="index.html" aria-label="PPN NEWS - Prakash Prabhaw News">
+                    <a href="{{ route('index') }}" aria-label="PPN NEWS - Prakash Prabhaw News">
                         <img src="assets/images/logo.gif" alt="" />
                     </a>
                 </div>
 
                 <nav class="nav-main" aria-label="मुख्य मेन्यू">
                     <ul class="nav-list">
-                        <li><a href="index.html" class="active">होम</a></li>
-                        <li><a href="news-listing.html">देश</a></li>
-                        <li><a href="news-listing.html">विदेश</a></li>
-                        <li><a href="news-listing.html">राजनीति</a></li>
+                        <li><a href="{{ route('index') }}" class="active">होम</a></li>
+                        <li><a href="{{ route('news-listing') }}">देश</a></li>
+                        <li><a href="{{ route('news-listing') }}">विदेश</a></li>
+                        <li><a href="{{ route('news-listing') }}">राजनीति</a></li>
                         <li class="has-sub">
-                            <a href="news-listing.html">राज्य
+                            <a href="{{ route('news-listing') }}">राज्य
                                 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor"
                                     stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M5 9l7 7 7-7" />
                                 </svg>
                             </a>
                             <ul class="sub-menu">
-                                <li><a href="news-listing.html">उत्तर प्रदेश</a></li>
-                                <li><a href="news-listing.html">मध्यप्रदेश</a></li>
-                                <li><a href="news-listing.html">उत्तराखंड</a></li>
+                                <li><a href="{{ route('news-listing') }}">उत्तर प्रदेश</a></li>
+                                <li><a href="{{ route('news-listing') }}">मध्यप्रदेश</a></li>
+                                <li><a href="{{ route('news-listing') }}">उत्तराखंड</a></li>
                             </ul>
                         </li>
-                        <li><a href="news-listing.html">मनोरंजन</a></li>
-                        <li><a href="news-listing.html">खेल</a></li>
-                        <li><a href="news-listing.html">क्राइम</a></li>
-                        <li><a href="all-category.html">सभी श्रेणियाँ</a></li>
+                        <li><a href="{{ route('news-listing') }}">मनोरंजन</a></li>
+                        <li><a href="{{ route('news-listing') }}">खेल</a></li>
+                        <li><a href="{{ route('news-listing') }}">क्राइम</a></li>
+                        <li><a href="{{ route('categories') }}">सभी श्रेणियाँ</a></li>
                     </ul>
                 </nav>
 
                 <div class="actions">
-                    <a href="news-video-listing.html" class="btn btn-outline-white">Live PPN</a>
+                    <a href="{{ route('news-video-listing') }}" class="btn btn-outline-white">Live PPN</a>
                     <button type="button" class="btn btn-white" data-model=".login-pop">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -134,39 +134,39 @@
                         <div class="marquee-track">
                             <ul class="marquee-list">
                                 <li>
-                                    <a href="news-detail.html">उपमुख्यमंत्री ब्रजेश पाठक के विरुद्ध कथित आपत्तिजनक
+                                    <a href="{{ route('news-detail') }}">उपमुख्यमंत्री ब्रजेश पाठक के विरुद्ध कथित आपत्तिजनक
                                         टिप्पणियों पर क्षेत्रवासियों ने जताई आपत्ति</a>
                                 </li>
                                 <li>
-                                    <a href="news-detail.html">शहर में आज से नई यातायात व्यवस्था लागू, प्रशासन ने जारी
+                                    <a href="{{ route('news-detail') }}">शहर में आज से नई यातायात व्यवस्था लागू, प्रशासन ने जारी
                                         किए निर्देश</a>
                                 </li>
                                 <li>
-                                    <a href="news-detail.html">प्रदेश में अगले तीन दिन मौसम बदलने की संभावना, विभाग ने
+                                    <a href="{{ route('news-detail') }}">प्रदेश में अगले तीन दिन मौसम बदलने की संभावना, विभाग ने
                                         जारी की चेतावनी</a>
                                 </li>
                                 <li>
-                                    <a href="news-detail.html">किसानों के लिए नई योजना की घोषणा, ऑनलाइन आवेदन शुरू</a>
+                                    <a href="{{ route('news-detail') }}">किसानों के लिए नई योजना की घोषणा, ऑनलाइन आवेदन शुरू</a>
                                 </li>
                             </ul>
                             <ul class="marquee-list" aria-hidden="true">
                                 <li>
-                                    <a href="news-detail.html" tabindex="-1">उपमुख्यमंत्री ब्रजेश पाठक के विरुद्ध कथित
+                                    <a href="{{ route('news-detail') }}" tabindex="-1">उपमुख्यमंत्री ब्रजेश पाठक के विरुद्ध कथित
                                         आपत्तिजनक
                                         टिप्पणियों पर क्षेत्रवासियों ने जताई आपत्ति</a>
                                 </li>
                                 <li>
-                                    <a href="news-detail.html" tabindex="-1">शहर में आज से नई यातायात व्यवस्था लागू,
+                                    <a href="{{ route('news-detail') }}" tabindex="-1">शहर में आज से नई यातायात व्यवस्था लागू,
                                         प्रशासन ने जारी
                                         किए निर्देश</a>
                                 </li>
                                 <li>
-                                    <a href="news-detail.html" tabindex="-1">प्रदेश में अगले तीन दिन मौसम बदलने की
+                                    <a href="{{ route('news-detail') }}" tabindex="-1">प्रदेश में अगले तीन दिन मौसम बदलने की
                                         संभावना, विभाग ने
                                         जारी की चेतावनी</a>
                                 </li>
                                 <li>
-                                    <a href="news-detail.html" tabindex="-1">किसानों के लिए नई योजना की घोषणा, ऑनलाइन
+                                    <a href="{{ route('news-detail') }}" tabindex="-1">किसानों के लिए नई योजना की घोषणा, ऑनलाइन
                                         आवेदन शुरू</a>
                                 </li>
                             </ul>
@@ -201,7 +201,7 @@
 
                     <ul class="search-list">
                         <li class="search-item">
-                            <a href="news-detail.html">
+                            <a href="{{ route('news-detail') }}">
                                 <span class="thumb"><img
                                         src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80"
                                         alt="" loading="lazy" /></span>
@@ -241,7 +241,7 @@
                         </li>
 
                         <li class="search-item">
-                            <a href="news-detail.html">
+                            <a href="{{ route('news-detail') }}">
                                 <span class="thumb"><img
                                         src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=300&q=80"
                                         alt="" loading="lazy" /></span>
@@ -280,7 +280,7 @@
                         </li>
 
                         <li class="search-item">
-                            <a href="news-detail.html">
+                            <a href="{{ route('news-detail') }}">
                                 <span class="thumb"><img
                                         src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=300&q=80"
                                         alt="" loading="lazy" /></span>
@@ -320,7 +320,7 @@
                         </li>
 
                         <li class="search-item">
-                            <a href="news-detail.html">
+                            <a href="{{ route('news-detail') }}">
                                 <span class="thumb"><img
                                         src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=300&q=80"
                                         alt="" loading="lazy" /></span>
@@ -351,7 +351,7 @@
                         </li>
 
                         <li class="search-item">
-                            <a href="news-detail.html">
+                            <a href="{{ route('news-detail') }}">
                                 <span class="thumb"><img
                                         src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=300&q=80"
                                         alt="" loading="lazy" /></span>
@@ -382,7 +382,7 @@
                         </li>
 
                         <li class="search-item">
-                            <a href="news-detail.html">
+                            <a href="{{ route('news-detail') }}">
                                 <span class="thumb"><img
                                         src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=300&q=80"
                                         alt="" loading="lazy" /></span>
@@ -424,21 +424,21 @@
     <footer>
         <div class="container">
             <div class="ft-head">
-                <a href="index.html" class="ft-logo" aria-label="प्रकाश प्रभाव न्यूज़">
+                <a href="{{ route('index') }}" class="ft-logo" aria-label="प्रकाश प्रभाव न्यूज़">
                     <img src="assets/images/logo.gif" alt="प्रकाश प्रभाव न्यूज़" />
                 </a>
                 <nav class="ft-nav" aria-label="मुख्य मेन्यू">
                     <ul>
-                        <li><a href="index.html">फ्रंट पेज</a></li>
-                        <li><a href="all-category.html">ताज़ा खबर</a></li>
-                        <li><a href="news-listing.html">क्राइम</a></li>
-                        <li><a href="news-video-listing.html">वीडियो</a></li>
-                        <li><a href="news-listing.html">राज्य</a></li>
-                        <li><a href="news-listing.html">विदेश</a></li>
-                        <li><a href="news-listing.html">खेल</a></li>
-                        <li><a href="news-listing.html">राजनीति</a></li>
-                        <li><a href="news-listing.html">चुनाव</a></li>
-                        <li><a href="all-category.html">सभी श्रेणियाँ</a></li>
+                        <li><a href="{{ route('index') }}">फ्रंट पेज</a></li>
+                        <li><a href="{{ route('categories') }}">ताज़ा खबर</a></li>
+                        <li><a href="{{ route('news-listing') }}">क्राइम</a></li>
+                        <li><a href="{{ route('news-video-listing') }}">वीडियो</a></li>
+                        <li><a href="{{ route('news-listing') }}">राज्य</a></li>
+                        <li><a href="{{ route('news-listing') }}">विदेश</a></li>
+                        <li><a href="{{ route('news-listing') }}">खेल</a></li>
+                        <li><a href="{{ route('news-listing') }}">राजनीति</a></li>
+                        <li><a href="{{ route('news-listing') }}">चुनाव</a></li>
+                        <li><a href="{{ route('categories') }}">सभी श्रेणियाँ</a></li>
                     </ul>
                 </nav>
             </div>
@@ -522,13 +522,13 @@
                 <nav class="ft-col ft-company" aria-label="जरूरी लिंक">
                     <h5>जरूरी लिंक</h5>
                     <ul>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="become-repoter.html">Become a Reporter</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                        <li><a href="about.html">Our Team</a></li>
-                        <li><a href="Epaper.html">E-Paper</a></li>
-                        <li><a href="blog.html">Blogs</a></li>
-                        <li><a href="news-video-listing.html">Live TV</a></li>
+                        <li><a href="{{ route('about') }}">About Us</a></li>
+                        <li><a href="{{ route('become-repoter') }}">Become a Reporter</a></li>
+                        <li><a href="{{ route('contact') }}">Contact Us</a></li>
+                        <li><a href="{{ route('about') }}">Our Team</a></li>
+                        <li><a href="{{ route('Epaper') }}">E-Paper</a></li>
+                        <li><a href="{{ route('blogs') }}">Blogs</a></li>
+                        <li><a href="{{ route('news-video-listing') }}">Live TV</a></li>
                     </ul>
                 </nav>
 
@@ -536,12 +536,12 @@
                     <h5>ताज़ा खबरें</h5>
                     <ul>
                         <li>
-                            <a href="news-detail.html" class="thumb">
+                            <a href="{{ route('news-detail') }}" class="thumb">
                                 <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=240&h=180&q=80"
                                     alt="देश-दुनिया की बड़ी खबरें" loading="lazy" />
                             </a>
                             <div class="info">
-                                <a href="news-detail.html" class="title">देश-दुनिया की बड़ी खबरों पर दिनभर की हर
+                                <a href="{{ route('news-detail') }}" class="title">देश-दुनिया की बड़ी खबरों पर दिनभर की हर
                                     महत्वपूर्ण अपडेट</a>
                                 <div class="meta">
                                     <span class="cat">देश</span><span class="date">31 अक्टूबर, 2026</span>
@@ -549,12 +549,12 @@
                             </div>
                         </li>
                         <li>
-                            <a href="news-detail.html" class="thumb">
+                            <a href="{{ route('news-detail') }}" class="thumb">
                                 <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=240&h=180&q=80"
                                     alt="साइबर ठगी से बचाव" loading="lazy" />
                             </a>
                             <div class="info">
-                                <a href="news-detail.html" class="title">साइबर ठगी से बचने के लिए पुलिस ने जारी की जरूरी
+                                <a href="{{ route('news-detail') }}" class="title">साइबर ठगी से बचने के लिए पुलिस ने जारी की जरूरी
                                     एडवाइजरी</a>
                                 <div class="meta">
                                     <span class="cat">क्राइम</span><span class="date">31 अक्टूबर, 2026</span>
@@ -562,12 +562,12 @@
                             </div>
                         </li>
                         <li>
-                            <a href="news-detail.html" class="thumb">
+                            <a href="{{ route('news-detail') }}" class="thumb">
                                 <img src="https://images.unsplash.com/photo-1547683905-f686c993aae5?auto=format&fit=crop&w=240&h=180&q=80"
                                     alt="मौसम और बारिश का अलर्ट" loading="lazy" />
                             </a>
                             <div class="info">
-                                <a href="news-detail.html" class="title">कई राज्यों में मौसम बदलने के आसार, बारिश को
+                                <a href="{{ route('news-detail') }}" class="title">कई राज्यों में मौसम बदलने के आसार, बारिश को
                                     लेकर अलर्ट</a>
                                 <div class="meta">
                                     <span class="cat">राज्य</span><span class="date">30 अक्टूबर, 2026</span>
@@ -590,7 +590,7 @@
                         </button>
                         <label class="ft-check">
                             <input type="checkbox" required />
-                            <span>मैंने <a href="privacy-policy.html">प्राइवेसी पॉलिसी</a> पढ़
+                            <span>मैंने <a href="{{ route('privacy-policy') }}">प्राइवेसी पॉलिसी</a> पढ़
                                 ली है और स्वीकार करता/करती हूँ।</span>
                         </label>
                     </form>
@@ -601,7 +601,7 @@
                 <p>Copyright © 2026 Prakash Prabhaw News. - All Right Reserved</p>
                 <ul>
                     <li><a href="terms-of-use.html">Terms of Use</a></li>
-                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="{{ route('privacy-policy') }}">Privacy Policy</a></li>
                     <li><a href="cookie-policy.html">Cookie Policy</a></li>
                 </ul>
             </div>
@@ -611,7 +611,7 @@
     <nav class="m-nav" aria-label="मोबाइल नेविगेशन">
         <ul>
             <li class="active">
-                <a href="index.html" aria-current="page">
+                <a href="{{ route('index') }}" aria-current="page">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
                         <path d="M3 11l9-8 9 8" />
@@ -622,7 +622,7 @@
                 </a>
             </li>
             <li>
-                <a href="all-category.html">
+                <a href="{{ route('categories') }}">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
                         <circle cx="12" cy="12" r="9" />
@@ -632,7 +632,7 @@
                 </a>
             </li>
             <li class="m-live">
-                <a href="news-video-listing.html" aria-label="Live PPN">
+                <a href="{{ route('news-video-listing') }}" aria-label="Live PPN">
                     <span class="live-ico">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -645,7 +645,7 @@
                 </a>
             </li>
             <li>
-                <a href="news-video-listing.html">
+                <a href="{{ route('news-video-listing') }}">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
                         <rect x="3" y="5" width="18" height="14" rx="3" />
@@ -671,7 +671,7 @@
     <div class="model ham-pop">
         <div class="model-body">
             <div class="ham-top">
-                <a href="index.html" class="ham-logo" aria-label="PPN NEWS - Prakash Prabhaw News">
+                <a href="{{ route('index') }}" class="ham-logo" aria-label="PPN NEWS - Prakash Prabhaw News">
                     <img src="assets/images/logo.gif" alt="PPN NEWS" />
                 </a>
                 <button type="button" class="btn btn-primary close" aria-label="मेन्यू बंद करें">
@@ -694,33 +694,33 @@
 
             <div class="mid-list">
                 <ul class="nav-list">
-                    <li><a href="index.html" class="active">होम</a></li>
-                    <li><a href="news-listing.html">देश</a></li>
-                    <li><a href="news-listing.html">विदेश</a></li>
-                    <li><a href="news-listing.html">राजनीति</a></li>
+                    <li><a href="{{ route('index') }}" class="active">होम</a></li>
+                    <li><a href="{{ route('news-listing') }}">देश</a></li>
+                    <li><a href="{{ route('news-listing') }}">विदेश</a></li>
+                    <li><a href="{{ route('news-listing') }}">राजनीति</a></li>
                     <li class="hasDropdown">
                         <div class="plu-ico"></div>
                         <a href="javascript:void(0);">राज्य</a>
                         <div class="dropdown-menu-ham">
                             <ul>
-                                <li><a href="news-listing.html">उत्तर प्रदेश</a></li>
-                                <li><a href="news-listing.html">मध्यप्रदेश</a></li>
-                                <li><a href="news-listing.html">उत्तराखंड</a></li>
+                                <li><a href="{{ route('news-listing') }}">उत्तर प्रदेश</a></li>
+                                <li><a href="{{ route('news-listing') }}">मध्यप्रदेश</a></li>
+                                <li><a href="{{ route('news-listing') }}">उत्तराखंड</a></li>
                             </ul>
                         </div>
                     </li>
-                    <li><a href="news-listing.html">मनोरंजन</a></li>
-                    <li><a href="news-listing.html">खेल</a></li>
-                    <li><a href="news-listing.html">क्राइम</a></li>
-                    <li><a href="news-listing.html">हेल्थ</a></li>
-                    <li><a href="blog.html">साहित्य/लेख</a></li>
-                    <li><a href="news-listing.html">टेक्नोलॉजी</a></li>
-                    <li><a href="news-listing.html">एक्सीडेंट</a></li>
-                    <li><a href="news-listing.html">खबरें हटके</a></li>
-                    <li><a href="all-category.html">ताज़ा खबर</a></li>
-                    <li><a href="news-listing.html">चुनाव 2024</a></li>
-                    <li><a href="news-video-listing.html">वीडियो</a></li>
-                    <li><a href="all-category.html">सभी श्रेणियाँ</a></li>
+                    <li><a href="{{ route('news-listing') }}">मनोरंजन</a></li>
+                    <li><a href="{{ route('news-listing') }}">खेल</a></li>
+                    <li><a href="{{ route('news-listing') }}">क्राइम</a></li>
+                    <li><a href="{{ route('news-listing') }}">हेल्थ</a></li>
+                    <li><a href="{{ route('blogs') }}">साहित्य/लेख</a></li>
+                    <li><a href="{{ route('news-listing') }}">टेक्नोलॉजी</a></li>
+                    <li><a href="{{ route('news-listing') }}">एक्सीडेंट</a></li>
+                    <li><a href="{{ route('news-listing') }}">खबरें हटके</a></li>
+                    <li><a href="{{ route('categories') }}">ताज़ा खबर</a></li>
+                    <li><a href="{{ route('news-listing') }}">चुनाव 2024</a></li>
+                    <li><a href="{{ route('news-video-listing') }}">वीडियो</a></li>
+                    <li><a href="{{ route('categories') }}">सभी श्रेणियाँ</a></li>
                 </ul>
             </div>
 
@@ -735,7 +735,7 @@
                         </svg>
                         Sign In
                     </a>
-                    <a href="news-video-listing.html" class="btn btn-outline-primary">
+                    <a href="{{ route('news-video-listing') }}" class="btn btn-outline-primary">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <circle cx="12" cy="12" r="3" />
@@ -867,7 +867,7 @@
                         <p class="pop-note">
                             By continuing, you agree to our
                             <a href="terms-of-use.html">Terms &amp; Conditions</a>
-                            and <a href="privacy-policy.html">Privacy Policy</a>.
+                            and <a href="{{ route('privacy-policy') }}">Privacy Policy</a>.
                         </p>
                     </form>
                 </div>
