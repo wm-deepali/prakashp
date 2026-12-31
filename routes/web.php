@@ -23,7 +23,7 @@ Route::get('clear-cache', function () {
     return '<h1>Clear Config cleared</h1>';
 });
 
-Route::view('/', 'front.index')->name('/');
+Route::view('/', 'front.index')->name('index');
 Route::view('/about', 'front.about')->name('about');
 Route::view('/categories', 'front.categories')->name('categories');
 Route::view('/contact', 'front.contact')->name('contact');
